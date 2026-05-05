@@ -1,0 +1,92 @@
+body {
+    background: url('tile.png') #B0C4DE;
+    color: #000000;
+}
+
+.layout {
+    width: 750px;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.site-header {
+    background: linear-gradient(#1b1e2b, #748699);
+    height: 120px;
+    vertical-align: middle;
+    position: relative;
+    padding-left: 20px;
+}
+
+.site-header .name {
+    display: block;
+    font-family: serif;
+    font-size: 2em;
+    color: #fff;
+}
+
+.site-header .sub {
+    font-family: sans-serif;
+    color: #CCDDEE;
+}
+
+.site-header img {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 120px;
+}
+
+.rule {
+    background: #404952;
+    height: 10px;
+}
+
+.sidebar {
+    width: 160px;
+    background: #C8D8E8;
+    vertical-align: top;
+    padding: 10px 0;
+}
+
+.content {
+    background: #fff;
+    vertical-align: top;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+    color: #003366;
+}
+
+.content h2 {
+    font-size: medium;
+    margin: 0 0 8px;
+}
+
+.footer {
+    text-align: center;
+    font-size: x-small;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #B0C4DE;
+}
+
+#content {
+    display: none;
+}
+
+.navbtn {
+    display: block;
+    width: 130px;
+    padding: 4px 0;
+    margin: 2px auto;
+    background: linear-gradient(#E8F0F8, #A0B8D0);
+    border: 1px solid #668;
+    border-radius: 3px;
+    text-align: center;
+    font-family: Arial;
+    font-size: 11px;
+    color: #003;
+    text-decoration: none;
+}
